@@ -33,6 +33,31 @@
       color: #fff;
       line-height: 2;
     }
+    .line{
+      width: 100%;
+      background: #fff;
+      /* margin: 10px 0; */
+      display: flex;
+      justify-content: center;
+    }
+    .line::before {
+      content: '------';
+      display: inline-block;
+      height: 1px;
+      background: #fff;
+      margin: 0 1em;
+    }
+    .line::after {
+      content: ' ------';
+      display: inline-block;
+      height: 1px;
+      background: #fff;
+      margin: 0 1em;
+    }
+    .box2 {
+      height: 50%;
+      background: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='20' height='20' viewBox='0 0 20 20' %3e%3cdefs%3e%3cradialGradient id='gradient'%3e%3cstop offset='0' stop-color='%23004000'%3e%3c/stop%3e%3cstop offset='0.85' stop-color='%23090'%3e%3c/stop%3e%3cstop offset='1' stop-color='%23f90'%3e%3c/stop%3e%3c/radialGradient%3e%3c/defs%3e%3cg%3e%3ccircle cx='0' cy='19' r='10' fill='url(%23gradient)' stroke='%23000'%3e%3c/circle%3e%3ccircle cx='20' cy='19' r='10' fill='url(%23gradient)' stroke='%23000'%3e%3c/circle%3e%3ccircle cx='10' cy='9' r='10' fill='url(%23gradient)' stroke='%23000'%3e%3c/circle%3e%3ccircle cx='0' cy='-1' r='10' fill='url(%23gradient)' stroke='%23000'%3e%3c/circle%3e%3ccircle cx='20' cy='-1' r='10' fill='url(%23gradient)' stroke='%23000'%3e%3c/circle%3e%3c/g%3e%3c/svg%3e") 0 0 / 30px 30px repeat;
+    }
   </style>
 </head>
 <body>
@@ -40,5 +65,55 @@
   <div class="box1">
     <h2>今天是个好日子</h2>
   </div>
+  <div class="line">我是分隔线</div>
+
+  <!-- <svg xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    width="300" height="400" viewBox="0 0 300 400"
+  >
+    <defs>
+      <radialGradient id="gradient">
+        <stop offset="0" stop-color="#004000"></stop>
+        <stop offset="0.85" stop-color="#090"></stop>
+        <stop offset="1" stop-color="#f90"></stop>
+      </radialGradient>
+    </defs>
+    <pattern id="pattern" width="20" height="20"
+      patternUnits="userSpaceOnUse"
+    >
+      <g>
+        <circle cx="0" cy="19" r="10" fill="url(#gradient)" stroke="#000"></circle>
+        <circle cx="20" cy="19" r="10" fill="url(#gradient)" stroke="#000"></circle>
+        <circle cx="10" cy="9" r="10" fill="url(#gradient)" stroke="#000"></circle>
+        <circle cx="0" cy="-1" r="10" fill="url(#gradient)" stroke="#000"></circle>
+        <circle cx="20" cy="-1" r="10" fill="url(#gradient)" stroke="#000"></circle>
+      </g>
+    </pattern>
+    <rect
+      width="26"
+      height="26"
+      fill="url(#pattern)"
+    ></rect>
+  </svg> -->
+  <!-- <svg xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    width="300" height="400" viewBox="0 0 300 400"
+  >
+    <defs>
+      <radialGradient id="gradient">
+        <stop offset="0" stop-color="#004000"></stop>
+        <stop offset="0.85" stop-color="#090"></stop>
+        <stop offset="1" stop-color="#f90"></stop>
+      </radialGradient>
+    </defs>
+    <g>
+      <circle cx="0" cy="19" r="10" fill="url(#gradient)" stroke="#000"></circle>
+      <circle cx="20" cy="19" r="10" fill="url(#gradient)" stroke="#000"></circle>
+      <circle cx="10" cy="9" r="10" fill="url(#gradient)" stroke="#000"></circle>
+      <circle cx="0" cy="-1" r="10" fill="url(#gradient)" stroke="#000"></circle>
+      <circle cx="20" cy="-1" r="10" fill="url(#gradient)" stroke="#000"></circle>
+    </g>
+  </svg> -->
+  <div class="box2"></div>
 </body>
 </html>
